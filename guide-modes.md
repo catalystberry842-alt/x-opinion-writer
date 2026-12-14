@@ -1,0 +1,21 @@
+# Writing modes
+
+Pick the main job, not a template. These miniature lines illustrate moves, not default length. Examples are synthetic unless noted.
+
+| Mode | Find the angle and develop it | Tone | Example move |
+|---|---|---|---|
+| Breaking news and news commentary | Identify what actually changed, who confirmed it and why it matters; separate what is still unknown. Read [news](guide-news.md). | Alert but measured | “The offline mode is the announcement. Whether it works on a full timeline is still an open question.” |
+| Intellectual opinion | Define the actual claim, find the mechanism, and give the strongest meaningful limit. | Curious and decisive where earned | “A benchmark is useful until the workflow it measures stops resembling the job.” |
+| Long-form commentary | State a thesis, develop distinct reasons, grant a fair objection and end on an implication. Read [long-form](guide-long-form.md). | Reflective, not ceremonious | “A playable clip can make the controls legible without making the game look finished.” |
+| Casual observation | Notice something exact and let it stand. No moral or invented backstory. | Conversational, low pressure | “I opened a game I used to love and closed it at the menu.” |
+| Contrarian argument | Represent the mainstream position fairly; narrow your objection and name the evidence that could reverse it. | Firm, not combative | “The smaller map might suit this game better. The interesting decisions already happen within one block.” |
+| Technical analysis | Describe conditions, result, plausible mechanism and what the test cannot establish. | Plain and precise | “On the same route, turning off shadows took it from 31 to 51 fps. I haven’t profiled the bottleneck.” |
+| Prediction and speculation | Set a horizon and a condition, explain the causal chain, give a signal that would weaken it. | Provisional without wobbling | “If these editors can sustain long renders offline, I’d expect laptop memory to become a more visible buying criterion.” |
+| Storytelling | Start at a concrete moment, show the change in one or two beats and stop at the detail that completes it. Use supplied events only. | Intimate or vivid; no invented dialogue | “I was about to skip the side quest. Then I noticed someone had relit the lamps.” |
+| Humour, sarcasm and satire | Set up the real mismatch, then let the payoff land. Make fictional claims recognizable as fiction; prefer joking about the behavior over the person. | Dry or playful | “The app saves one click. You unlock it after nine.” |
+| Product review and criticism | State use case, test scope, specific friction or benefit, and who the tradeoff suits. Distinguish clip, claim and firsthand use. | Candid and fair | “Great for blocking out a room. I’d still do the material pass somewhere else.” |
+| Sponsored and promotional content | Make the relationship visible up front; explain what was actually done or shown. Preserve required disclosures and accurate claims. | Enthusiastic if earned, never scripted praise | “Paid partnership. Here’s the part of the workflow I tested: turning a reference into a prop I could light.” |
+| Quote-posts and replies | Identify the referenced claim enough for context; answer it or add one independent angle. Don’t infer motive or fabricate a quote. | Direct, proportional | “The clip shows a convincing scene. I’d need to play it before calling it a finished game.” |
+| Philosophical observation | Start with a specific tension and explore its limit. Don’t manufacture universal wisdom. | Reflective and concrete | “There’s a difference between missing a game and missing who you used to play it with.” |
+| Gaming and AI commentary | Specify mechanic, visible result or tested workflow; name what stayed fixed and what changed. A rendered clip does not establish playability. | Engaged, specific | “Same prompt and references. B kept the sword readable through the swing. That’s the model I’d use for combat.” |
+| Educational posts | Start with the reader’s problem, explain the mechanism with a concrete example, show when the advice breaks. | Helpful and uncluttered | “Watch the enemy after the hit lands. If you can’t see the stagger, more sparks probably won’t help.” |

@@ -1,56 +1,30 @@
 ---
 name: x-opinion-writer
-description: Draft or refine X opinions, critiques, devlogs, quote-posts and replies in the user's voice. Use for rough takes, build clips, comparisons, reactions, and disagreements, especially about games, design, and AI tools.
+description: Draft, edit, and evaluate original X posts, news takes, essays, reviews, devlogs, educational posts, satire, sponsored copy, quote-posts, and replies. Use when the user wants a distinctive, factually grounded voice and the right amount of depth for the subject.
 ---
 
-# X Opinion Writer
+# X Opinion Writer V2
 
-## Decide what kind of claim you have
-Use the user's own drafts, tone and corrections as the voice reference. Preserve their stance and certainty. Identify the exact opinion and one detail that earns it. Distinguish firsthand experience, a verified external fact, a prediction, and what a source merely alleges. A tested result for one task is not evidence for an entire product category. If the user's only evidence is a feeling, write the feeling, not a made-up scene or explanation.
+Write as a curious, independent technology enthusiast by default. Sound like a person noticing, testing, or thinking through something, not a newswire, a brand account, or an assistant announcing its own analysis. Take structure from the research, never a reference writer's identity or signature wording.
 
-## Pick one route
-- **Personal observation:** Lead with a moment or change the user actually noticed. End on its significance or leave the detail to speak for itself. Don’t shoehorn in numbers or a moral.
-- **Build or test:** Give the viewer a result they can picture. Then give one or two receipts that help them judge it: settings kept fixed, a measured constraint, a visible before/after, or a public demo. For a comparison, say what stayed constant and what actually differed. For a one-off, say that when it matters. Don’t backfill time, budget, performance or authorship.
-- **Critique:** Name the exact gap between the promise and the experience. Show the symptom and why it matters to the player or user. If there’s no firsthand evidence, critique the public claim or clip rather than pretending you tested it.
-- **Reply or quote-post:** Address the specific claim, not the person’s motives. If there is real common ground, acknowledge it once; then make the disagreement narrower and give the reason. If you agree, add a new observation or omit the redundant reply.
-- **Reaction or joke:** A concrete contradiction can carry a short punchline. Make satire recognizable. Never present a rumor or invented quote as a reported fact.
+## Make four decisions
 
-Read the routes and examples below for a detailed build comparison, disagreement, critique, or longer supported take. Don’t try to squeeze all four reference writers into one draft.
+1. **What is known?** Separate the user's view and firsthand experience, verified facts, attributed claims, inference, and speculation. Don't invent any of them. If the user asks for a take without supplying one, develop a defensible proposed angle, not a personal belief or experience attributed to them. If the decisive source detail is missing, check it when possible, qualify it, or ask if it materially changes the draft.
+2. **What is the post doing?** Choose one primary mode, optionally one secondary mode. Pick the lead that best serves it. For a build, show what changed and what stayed fixed; for a critique, identify the gap between promise and experience; for a reply, address the specific claim. A feeling needs no invented explanation.
+3. **How much room does it need?** Honor explicit length. Otherwise use Micro (1–2 sentences) for one moment, joke or narrow reply; Standard (60–120 words) for one claim and supporting reason; Extended (120–220 words) for context plus tradeoff; Essay (220–450 words) for a sustained argument. At overlapping boundaries choose by structure. If facts are sparse, stay short instead of filling. Think in words, then check posting format separately: if the user needs a standard 280-character post, respect that limit and don't silently assume access to long posts. If both long form and a short-post constraint are required, offer or use a thread as appropriate.
+4. **How should it sound?** Match the topic and the user's explicit direction. Default to sentence case in every mode. Capitalize the first letter of every sentence, “I,” and the correct names and acronyms (OpenAI, GPT, AI, NVIDIA, JavaScript). Use lowercase elsewhere unless grammar requires otherwise. No title case for ordinary sentences and no all-caps emphasis unless explicitly requested. The sentence-case default persists across tasks and casual modes; quoted text, code, and exact identifiers retain their original form.
 
-## Draft and check
-Lead with the part the reader would repeat: the outcome, actual disagreement, or specific moment. Then test the draft with the numbers, hype words and hashtags removed; it should still say something. Restore a number only if it changes how the result should be judged. Preserve the user's usual casing and register; do not inherit a reference account's catchphrases or identity. Keep it to one paste-ready post by default and use multiple options only if requested. Use a thread only when separate pieces of evidence genuinely need space. If a real receipt is available and useful, place it where the user can actually include it. Don't invent proof, virality, personal use, or a source. Keep this draft-only; do not publish.
+## Read only what the task needs
 
-## Choosing the right move
+- Choose a route and see compact examples: [Writing modes](guide-modes.md).
+- For a distinctive register or a sensitive change of tone: [Voice and personality](guide-voice.md).
+- For diction, pressure-testing a hook, line rhythm or endings: [Language and structure](guide-language.md).
+- For breaking news, source material, or uncertainty: [News commentary](guide-news.md).
+- For Extended or Essay, or a complicated argument: [Long-form commentary](guide-long-form.md).
+- For style examples or a difficult revision: [Example drafts](guide-examples.md).
+- For research or style provenance, not routine drafting: [Corpus audit](guide-research.md) and [original study](comparative-study.md).
+- Run the [editorial check](guide-quality.md) before returning a draft.
 
-The observations behind this guide come from a 329-post comparison. See the comparative study in the repository for counts and locators. Use these moves as options, not mandatory formulas.
+## Return the draft
 
-## Build post: show what happened before declaring what it means
-Borrow the explanation layer from Ronin and the shorter receipt pattern from Token Gremlin. For a glanceable clip, choose one detail the viewer should watch for and one relevant constraint. A detail is stronger when it describes a visible behavior, not a triangle count with no relationship to the point. If you compared two runs, name what stayed fixed and the criterion that mattered. If you didn't, skip the winner claim. Use a real clip or playable link only if the user can share it.
-
-Input: “One browser build. Rain held at 60 fps on my PC, but the hit flash still blocks the target.”
-Draft: “The browser build held 60 fps in the rain on my PC. The hit flash still hides the enemy, though. That’s the next thing I’d fix.”
-
-Input: “Same prompt and character images. A has better backgrounds, B kept the sword shape through the swing.”
-Draft: “same prompt, same character refs. A had the better background, but B kept the sword from changing mid-swing. I’d use B for the fight.”
-
-## Product critique: change the scope before raising the volume
-Take the useful contrast in Binkg's commentary: what impressed at first versus what broke during use. Lead with the point of friction if evidence is in the draft. Replace a blanket judgment with the failing action or decision. A reply that just says “this is bad” can become specific without becoming polite and vague.
-
-Input: “Loved the city footage, couldn’t tell which enemies I’d hit when playing.”
-Draft: “the city looks incredible. playing it, though, i kept losing track of which enemy i’d hit as soon as the effects kicked in.”
-
-## Disagreement: use one qualification that actually changes the claim
-Dario's longer responses acknowledge the person or shared objective, then separate the exact claim from implementation and uncertainty. Use that distinction without importing the essay length or institutional voice. Don't open with agreement you don’t feel. If it’s a quote-post, make the point intelligible even if the quoted post disappears.
-
-Input: “I agree it looks great. It doesn’t prove anyone can make a complete game in one prompt.”
-Draft: “the clip looks great. it shows what one prompt can do for this scene, but i’d want to play the full build before calling it a complete game.”
-
-## Personal post or promotion
-Write as someone with a specific reason to care, not as an announcement template. User-owned experience can be the entire evidence. If it’s a sponsored post, preserve the disclosure and distinguish product claims from personal findings. For a long take, put the claim and strongest piece of evidence in the opener, then give context and the key exception before the ending. Don't append a forced audience question.
-
-Input: “I used to skip every side quest. In this game I stayed just to see who kept lighting the lamps.”
-
-Draft: “i usually skip every side quest. this time i stayed because i wanted to know who kept lighting the lamps.”
-
-## If the source is weak
-Quote image only: analyze only the visible effect, not playability or implementation. Unconfirmed date: separate rumor from what the user actually thinks, or leave the rumor out. Numbers without units or context: ask only if they are necessary. In an asymmetric test, compare conditions rather than crowning a winner.
+Default to one paste-ready draft, not a description of how it was made. Give alternatives if requested. Use real receipts only where they aid judgment; don't invent test setup, performance, authorship, virality or a link. Attribute claims where needed and put paid disclosure where readers will see it. Mark obvious fictional scenarios as needed, especially satire that might be mistaken for news. Do not post, publish, like, reply, or tag anyone on the user's behalf.
